@@ -1,0 +1,41 @@
+package org.collectionset;
+
+import java.util.HashMap;
+import java.util.LinkedHashMap;
+import java.util.Map;
+
+public class Collection_Map {
+public static void main(String[] args) {
+	
+	// in Map we use put, it allow key value pair. first generic datatype is key and second generic datatype is value
+	// linkedhashset allow duplicates and null, print last duplicate value in key, allow null in both key and value.
+	// printing order firstinfirstout
+	
+	Map<String,Integer> m = new LinkedHashMap<>();
+	m.put("Allen", null);
+	m.put("Allen", 10);
+	m.put("Ben", 10);
+	m.put("chris", 30);
+	m.put("david", 40);
+	m.put("Enoch", null);
+	m.put(null, 50);
+	
+	System.out.println(m);
+	System.out.println("-----------------------------");
+	
+	// Hashset allow duplicates and null, print last duplicate key value, allow null in both key and value.
+	// printing order is random
+	
+	Map<String,Integer> m1 = new HashMap<>();
+	m1.put("Allen", null);
+	m1.put("Allen", 10);
+	m1.put("Ben", 20);
+	m1.put("chris", 30);
+	m1.put("david", 40);
+	m1.put("Enoch", null);
+	m1.put(null, 50);
+	
+	System.out.println(m1);
+	
+}
+}

@@ -1,0 +1,20 @@
+package org.collectionset;
+
+import java.util.LinkedHashMap;
+import java.util.Map;
+
+public class Collection_Map {
+public static void main(String[] args) {
+	Map<String,Integer> m = new LinkedHashMap<>();
+	m.put("Allen", null);
+	m.put("Allen", 10);
+	m.put("Ben", 20);
+	m.put("chris", 30);
+	m.put("david", 40);
+	m.put("enoch", null);
+	m.put(null, 50);
+	
+	System.out.println(m);
+	
+}
+}

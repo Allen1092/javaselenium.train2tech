@@ -1,0 +1,112 @@
+package org.strings;
+
+public class StringTasks {
+//	static String a = "hello";
+//	static String rev = " ";
+	
+public static void main(String[] args) {
+	
+	// ****Task: Reverse String****
+	
+//	String a = "hello";
+//    String rev = " ";
+//	 for(int i= a.length()-1;i>=0;i--) {
+//		 rev += a.charAt(i);
+//	 }
+//	 System.out.println(rev);
+	
+	
+	// ****Task: Count Vowels****
+	
+//	String name = "Hello World";
+//	int count = 0;
+//	
+//	for(int i=0; i<name.length(); i++) {
+//		if(name.charAt(i)== 'a'|| name.charAt(i)=='e' || name.charAt(i)=='i' || name.charAt(i)=='o' || name.charAt(i)=='u') {
+//			count++;
+//		}
+//	}
+//	System.out.println("No of Vowels is: "+count);
+	
+	
+	//****Task: Check Palindrome****
+	
+//	String word = "madam";
+//	String rev = "";
+//	
+//	for(int i=word.length()-1; i>=0; i--) {
+//		rev += word.charAt(i);
+//	}
+//	System.out.println(rev);
+//	
+//	if(rev.equals(word)) {
+//		System.out.println("Its Palindrome");
+//	}else {
+//		System.out.println("Not Palindrome");
+//	}
+	
+	//****Task: UpperCase****
+	
+//	String a = "java";
+//	System.out.println("Before "+a+" "+"After "+ a.toUpperCase());
+	
+	//****Task: Count Words in sentence****
+	
+//	String word = "java is fun to learn";
+//	String[] res = word.split(" ");
+//	int count = 0;
+//	
+//	for(int i=0; i<res.length; i++) {
+//	count++;
+//	}
+//	System.out.println("No of word is: "+count);
+	
+	//****Task is Replace the Character****
+	
+//	String name = "Banana";
+//	String res = name.replace('a', 'o');
+//	System.out.println(res);
+	
+	//****Task is Remove Spaces from String****
+	
+//	String a = "java is programming language";
+//	String res = a.replaceAll(" ", "");
+//	System.out.println("Before: "+a);
+//	System.out.println("After: "+res);
+	
+	//****Task is: Count thr words without using length() inbuilt method****
+	
+//	String name = "Hello";
+//	int count = 0;
+//	
+//	for(char a : name.toCharArray()) {
+//		count++;
+//	}
+//	System.out.println(count);
+	
+	
+	//****Print each Character on new line****
+	
+//	String Name = "java";
+//	
+//	for(int i=0; i<Name.length(); i++) {
+//		System.out.println(Name.charAt(i));
+//	}
+	
+	
+	//****Count Consonants****
+	
+	String Name = "java programming";
+	int count = 0;
+	
+	for(int i=0; i<Name.length(); i++) {
+		if(Name.charAt(i) != 'a' && Name.charAt(i) != 'e' && Name.charAt(i) != 'i' && Name.charAt(i) != 'o' && Name.charAt(i) != 'u' ) {
+			count+=Name.charAt(i);
+		}
+	}
+	System.out.println(count);
+	
+	
+	
+}	
+}

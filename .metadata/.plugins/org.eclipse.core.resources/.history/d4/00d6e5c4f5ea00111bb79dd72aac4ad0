@@ -1,0 +1,19 @@
+package org.collectiontest;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class CollectionMap_SaturdayTest {
+public static void main(String[] args) {
+	
+	Map<Integer, String> m1 = new HashMap<Integer, String>();
+	m1.put(101, "Java");
+	m1.put(102, "Python");
+	m1.put(103, "Selenium");
+	m1.put(104, "SQL");
+	
+	m1.keySet();
+	
+	
+}
+}

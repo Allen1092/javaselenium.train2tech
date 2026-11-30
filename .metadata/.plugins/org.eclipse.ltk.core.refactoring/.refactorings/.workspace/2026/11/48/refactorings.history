@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename Java project &apos;org.collection_set&apos; to &apos;CollectionSet&apos;&#x0D;&#x0A;- Original element: &apos;org.collection_set&apos;&#x0D;&#x0A;- Renamed element: &apos;org.collection_set&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename Java project &apos;org.collection_set&apos;" flags="7" id="org.eclipse.jdt.ui.rename.java.project" input="=org.collection_set" name="CollectionSet" references="true" stamp="1795623331375" version="1.0"/>
+</session>

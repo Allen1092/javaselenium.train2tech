@@ -1,0 +1,12 @@
+package org.differentpackage1;
+//child
+import org.differentpackage.EmployeeDetails;
+
+public class CompanyDetails {
+	
+public static void main(String[] args) {
+	//CompanyDetails ed = new CompanyDetails();
+	EmployeeDetails ed = new EmployeeDetails();
+	ed.empdetails();
+}
+}

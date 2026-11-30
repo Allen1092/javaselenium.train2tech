@@ -1,0 +1,13 @@
+package methodoveriding.org;
+
+public class SBI extends Bank {
+
+	public void getInterest(String a) {
+		System.out.println("SBI Interest Rate is:"+" "+a);
+        super.getInterest("%");
+	}
+//	public static void main(String[] args) {
+//		SBI s = new SBI();
+//		s.getInterest("6.5%");
+//	}
+}

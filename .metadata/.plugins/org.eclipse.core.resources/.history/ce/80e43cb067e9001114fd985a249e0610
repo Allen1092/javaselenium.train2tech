@@ -1,0 +1,25 @@
+package org.collectionset;
+
+import java.util.LinkedHashMap;
+import java.util.Map;
+
+public class Collection_Map {
+public static void main(String[] args) {
+	
+	//in map we use put
+	// linkedhashset allow duplicates and null, print last duplicate key value as single value 
+	// printing order firstinfirstout
+	
+	Map<String,Integer> m = new LinkedHashMap<>();
+	m.put("Allen", null);
+	m.put("Allen", 10);
+	m.put("Ben", 20);
+	m.put("chris", 30);
+	m.put("david", 40);
+	m.put("Enoch", null);
+	m.put(null, 50);
+	
+	System.out.println(m);
+	
+}
+}
